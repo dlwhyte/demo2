@@ -1,2 +1,2 @@
 # demo2
-Class demo
+This is a great class demo
